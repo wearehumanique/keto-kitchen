@@ -1836,5 +1836,58 @@
    "Can be salty from the fish sauce and stock. Use salt-reduced stock."
   ],
   "added": "2026-11-24"
+ },
+ {
+  "id": "pan-fried-lamb-chops",
+  "name": "Pan-fried lamb chops with garlic, rosemary and broccolini",
+  "source": {
+   "label": "Made for your tastes"
+  },
+  "meal": [
+   "Dinner"
+  ],
+  "types": [
+   "Lamb",
+   "Quick & easy"
+  ],
+  "time": "20 min",
+  "servings": 2,
+  "perServing": {
+   "netCarbs": 3,
+   "protein": 42,
+   "fat": 40,
+   "kcal": 560
+  },
+  "rating": "good",
+  "verdict": "Very low carb and quick. Lamb is fatty, so this is a big meal. Trim some fat or have one chop less on lighter days.",
+  "ingredients": [
+   "4 lamb loin chops (about 600 g), or 6 lamb cutlets",
+   "1 tbsp olive oil",
+   "15 g butter",
+   "3 cloves garlic, lightly smashed",
+   "2 sprigs fresh rosemary",
+   "1 bunch broccolini (about 175 g), ends trimmed",
+   "Half a lemon",
+   "Salt flakes and cracked black pepper"
+  ],
+  "method": [
+   "Take the chops out of the fridge 15 minutes before cooking. Pat dry and season well with salt and pepper.",
+   "Heat the oil in a heavy frying pan over medium-high heat until shimmering.",
+   "Stand the chops on their fat edge for 2 minutes to render and crisp the fat, using tongs to hold them.",
+   "Lay them flat and cook 3 to 4 minutes per side for medium-rare (cutlets: 2 to 3 minutes per side).",
+   "In the last minute add the butter, garlic and rosemary. Tilt the pan and spoon the foaming butter over the chops.",
+   "Rest the chops on a plate for 5 minutes.",
+   "While they rest, cook the broccolini in the same pan with a splash of water for 3 to 4 minutes until bright green and tender.",
+   "Serve with a squeeze of lemon over everything."
+  ],
+  "tips": [
+   "Cutlets are leaner than loin chops, and forequarter chops are the cheapest option.",
+   "Good with a mint and cucumber salad or the leftover pan juices instead of a sauce.",
+   "Skip mint jelly and bottled sauces: they're full of sugar."
+  ],
+  "warnings": [
+   "High in calories (about 560 kcal per serve) because lamb chops are fatty."
+  ],
+  "added": "2026-11-30"
  }
 ]
