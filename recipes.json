@@ -2259,5 +2259,218 @@
    "High in salt, so keep to a serve or two a day and drink plenty of water.",
    "Raw meat: dry at 70 °C and do the oven finish so it's safe."
   ]
+ },
+ {
+  "source": {
+   "label": "Made for your tastes"
+  },
+  "meal": [
+   "Snack"
+  ],
+  "types": [
+   "Jerky",
+   "Snacks"
+  ],
+  "servings": "about 13 (30 g each)",
+  "rating": "good",
+  "added": "2026-12-01",
+  "id": "jerky-berbere",
+  "name": "Ethiopian berbere beef jerky",
+  "time": "20 min + marinate + 5 hr drying",
+  "perServing": {
+   "netCarbs": 1,
+   "protein": 18,
+   "fat": 2,
+   "kcal": 95
+  },
+  "verdict": "Warm, earthy and hot, with fenugreek and cardamom. Very different from anything in a servo.",
+  "ingredients": [
+   "1 kg lean beef: topside, silverside or eye round",
+   "2 tbsp berbere spice mix",
+   "80 ml tamari or salt-reduced soy sauce",
+   "2 tbsp lemon juice",
+   "3 cloves garlic, grated",
+   "1 tbsp grated ginger",
+   "1 tsp ground cardamom (optional, for extra fragrance)",
+   "2 tsp monk fruit sweetener"
+  ],
+  "method": [
+   "Put the beef in the freezer for 1 to 2 hours until firm. This makes thin slicing easy.",
+   "Trim off all visible fat (fat goes rancid). Slice against the grain into strips about 5 mm thick.",
+   "Mix the marinade in a zip-lock bag or container. Add the strips, massage well and refrigerate 12 to 24 hours.",
+   "Drain and pat the strips dry with paper towel. Lay them on the dehydrator trays without touching.",
+   "Dry at 70 °C (or your dehydrator's highest setting) for 4 to 6 hours. It's ready when a strip bends and cracks but doesn't snap.",
+   "For food safety, finish the strips on a tray in a 135 °C oven for 10 minutes.",
+   "Cool completely, then store airtight in the fridge for up to 2 weeks, or freeze."
+  ],
+  "tips": [
+   "Berbere is at specialty spice shops (Gewürzhaus, Herbie's) or Amazon AU. Check the label has no added sugar."
+  ],
+  "warnings": [
+   "High in salt, so keep to a serve or two a day and drink plenty of water.",
+   "Raw meat: dry at 70 °C and do the oven finish so it's safe."
+  ]
+ },
+ {
+  "source": {
+   "label": "Made for your tastes"
+  },
+  "meal": [
+   "Snack"
+  ],
+  "types": [
+   "Jerky",
+   "Snacks"
+  ],
+  "servings": "about 13 (30 g each)",
+  "rating": "good",
+  "added": "2026-12-01",
+  "id": "jerky-jamaican-jerk",
+  "name": "Jamaican jerk beef jerky",
+  "time": "25 min + marinate + 5 hr drying",
+  "perServing": {
+   "netCarbs": 2,
+   "protein": 18,
+   "fat": 2,
+   "kcal": 95
+  },
+  "verdict": "Jerk jerky: allspice, thyme and scotch bonnet heat. Hot, fragrant and a bit tropical.",
+  "ingredients": [
+   "1 kg lean beef: topside, silverside or eye round",
+   "4 spring onions, roughly chopped",
+   "1 to 2 habanero or scotch bonnet chillies (seeds out for less heat)",
+   "4 cloves garlic",
+   "1 tbsp fresh thyme leaves",
+   "2 tsp ground allspice",
+   "1/2 tsp ground cinnamon",
+   "1/2 tsp ground nutmeg",
+   "60 ml tamari",
+   "Juice of 2 limes",
+   "1 tbsp monk fruit sweetener"
+  ],
+  "method": [
+   "Put the beef in the freezer for 1 to 2 hours until firm. This makes thin slicing easy.",
+   "Trim off all visible fat (fat goes rancid). Slice against the grain into strips about 5 mm thick.",
+   "Blitz everything except the beef in a small blender to a paste before mixing it through.",
+   "Mix the marinade in a zip-lock bag or container. Add the strips, massage well and refrigerate 12 to 24 hours.",
+   "Drain and pat the strips dry with paper towel. Lay them on the dehydrator trays without touching.",
+   "Dry at 70 °C (or your dehydrator's highest setting) for 4 to 6 hours. It's ready when a strip bends and cracks but doesn't snap.",
+   "For food safety, finish the strips on a tray in a 135 °C oven for 10 minutes.",
+   "Cool completely, then store airtight in the fridge for up to 2 weeks, or freeze."
+  ],
+  "tips": [
+   "Wear gloves when handling habaneros, and don't touch your eyes."
+  ],
+  "warnings": [
+   "High in salt, so keep to a serve or two a day and drink plenty of water.",
+   "Raw meat: dry at 70 °C and do the oven finish so it's safe.",
+   "Very hot. Use one chilli the first time."
+  ]
+ },
+ {
+  "source": {
+   "label": "Made for your tastes"
+  },
+  "meal": [
+   "Snack"
+  ],
+  "types": [
+   "Jerky",
+   "Snacks"
+  ],
+  "servings": "about 13 (30 g each)",
+  "rating": "good",
+  "added": "2026-12-01",
+  "id": "jerky-peruvian-aji",
+  "name": "Peruvian ají panca and lime beef jerky",
+  "time": "20 min + marinate + 5 hr drying",
+  "perServing": {
+   "netCarbs": 1,
+   "protein": 18,
+   "fat": 2,
+   "kcal": 95
+  },
+  "verdict": "Smoky-fruity Peruvian chilli with cumin and lime. Mild heat, big flavour.",
+  "ingredients": [
+   "1 kg lean beef: topside, silverside or eye round",
+   "2 tbsp ají panca paste (or 1 tbsp chipotle paste plus 1 tsp smoked paprika)",
+   "60 ml tamari",
+   "2 tbsp red wine vinegar",
+   "Juice of 1 lime",
+   "2 tsp ground cumin",
+   "1 tsp dried oregano",
+   "3 cloves garlic, grated",
+   "1 tsp black pepper"
+  ],
+  "method": [
+   "Put the beef in the freezer for 1 to 2 hours until firm. This makes thin slicing easy.",
+   "Trim off all visible fat (fat goes rancid). Slice against the grain into strips about 5 mm thick.",
+   "Mix the marinade in a zip-lock bag or container. Add the strips, massage well and refrigerate 12 to 24 hours.",
+   "Drain and pat the strips dry with paper towel. Lay them on the dehydrator trays without touching.",
+   "Dry at 70 °C (or your dehydrator's highest setting) for 4 to 6 hours. It's ready when a strip bends and cracks but doesn't snap.",
+   "For food safety, finish the strips on a tray in a 135 °C oven for 10 minutes.",
+   "Cool completely, then store airtight in the fridge for up to 2 weeks, or freeze."
+  ],
+  "tips": [
+   "Ají panca paste is on Amazon AU or at Latin grocers."
+  ],
+  "warnings": [
+   "High in salt, so keep to a serve or two a day and drink plenty of water.",
+   "Raw meat: dry at 70 °C and do the oven finish so it's safe."
+  ]
+ },
+ {
+  "source": {
+   "label": "Made for your tastes"
+  },
+  "meal": [
+   "Snack"
+  ],
+  "types": [
+   "Jerky",
+   "Snacks"
+  ],
+  "servings": "about 13 (30 g each)",
+  "rating": "good",
+  "added": "2026-12-01",
+  "id": "jerky-lamb-zaatar",
+  "name": "Middle Eastern lamb jerky with za'atar and sumac",
+  "time": "25 min + marinate + 4 hr drying",
+  "perServing": {
+   "netCarbs": 1,
+   "protein": 17,
+   "fat": 4,
+   "kcal": 105
+  },
+  "verdict": "Lemony sumac, herby za'atar and cumin on lean lamb. Like a shawarma snack.",
+  "ingredients": [
+   "1 kg lamb leg steaks or backstrap, all fat trimmed",
+   "3 tbsp tamari",
+   "2 tbsp lemon juice",
+   "2 tbsp za'atar, plus extra to sprinkle",
+   "1 tbsp sumac",
+   "2 tsp ground cumin",
+   "1 tsp smoked paprika",
+   "1/2 tsp ground cinnamon",
+   "3 cloves garlic, grated"
+  ],
+  "method": [
+   "Put the lamb in the freezer for 1 to 2 hours until firm. This makes thin slicing easy.",
+   "Trim off all visible fat (fat goes rancid). Slice against the grain into strips about 5 mm thick.",
+   "Mix the marinade in a zip-lock bag or container. Add the strips, massage well and refrigerate 12 to 24 hours.",
+   "Drain and pat the strips dry with paper towel. Lay them on the dehydrator trays without touching.",
+   "Before drying, sprinkle a little extra za'atar on one side.",
+   "Dry at 70 °C (or your dehydrator's highest setting) for 3 to 5 hours. It's ready when a strip bends and cracks but doesn't snap.",
+   "For food safety, finish the strips on a tray in a 135 °C oven for 10 minutes.",
+   "Cool completely, then store airtight in the fridge for up to 2 weeks, or freeze."
+  ],
+  "tips": [
+   "Za'atar and sumac are in the spice aisle at Coles and Woolworths.",
+   "Trim the lamb really well. Leftover fat can go rancid in jerky."
+  ],
+  "warnings": [
+   "High in salt, so keep to a serve or two a day and drink plenty of water.",
+   "Raw meat: dry at 70 °C and do the oven finish so it's safe."
+  ]
  }
 ]
